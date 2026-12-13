@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+build/
+dist/
+OmniClicker/
+*.exe
+*.lnk
+# user data written next to the app
+omniclicker_settings.json
+omniclicker_selftest.txt
+macros/
+images/
+profiles/
